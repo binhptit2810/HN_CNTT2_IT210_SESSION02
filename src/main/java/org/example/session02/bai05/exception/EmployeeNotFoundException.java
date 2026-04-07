@@ -1,4 +1,4 @@
-package org.example.session02.exception;
+package org.example.session02.bai05.exception;
 
 public class EmployeeNotFoundException extends RuntimeException {
     private final String employeeCode;

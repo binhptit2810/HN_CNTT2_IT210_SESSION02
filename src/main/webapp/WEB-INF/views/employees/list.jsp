@@ -13,7 +13,6 @@
     </style>
 </head>
 <body>
-<%@ include file="/WEB-INF/views/fragments/header.jsp" %>
 <fmt:setLocale value="vi_VN"/>
 
 <h1>Danh sach nhan vien</h1>
@@ -57,7 +56,5 @@
     <strong><fmt:formatNumber value="${technicalTotalSalary}" type="currency" currencyCode="VND" maxFractionDigits="0"/></strong>
 </p>
 
-<%@ include file="/WEB-INF/views/fragments/footer.jsp" %>
 </body>
 </html>
-

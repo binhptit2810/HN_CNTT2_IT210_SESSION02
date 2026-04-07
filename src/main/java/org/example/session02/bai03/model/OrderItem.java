@@ -1,4 +1,4 @@
-package org.example.session02.model;
+package org.example.session02.bai03.model;
 
 import java.math.BigDecimal;
 import java.util.Date;

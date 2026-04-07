@@ -1,6 +1,6 @@
-package org.example.session02.controller;
+package org.example.session02.bai04.controller;
 
-import org.example.session02.model.EventItem;
+import org.example.session02.bai04.model.EventItem;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -42,4 +42,5 @@ public class EventController {
         return "redirect:/events/search";
     }
 }
+
 

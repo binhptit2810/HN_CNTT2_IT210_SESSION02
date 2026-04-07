@@ -1,9 +1,9 @@
-package org.example.session02.controller;
+package org.example.session02.bai05.controller;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;
-import org.example.session02.model.Employee;
-import org.example.session02.service.EmployeeService;
+import org.example.session02.bai05.model.Employee;
+import org.example.session02.bai05.service.EmployeeService;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -42,5 +42,4 @@ public class EmployeeController {
         return "employees/detail";
     }
 }
-
 

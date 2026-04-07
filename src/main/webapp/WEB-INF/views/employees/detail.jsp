@@ -7,7 +7,6 @@
     <title>Chi tiet nhan vien</title>
 </head>
 <body>
-<%@ include file="/WEB-INF/views/fragments/header.jsp" %>
 <fmt:setLocale value="vi_VN"/>
 
 <h1>Chi tiet nhan vien</h1>
@@ -33,7 +32,5 @@
 
 <p><a href="<c:url value='/employees'/>">Quay lai</a></p>
 
-<%@ include file="/WEB-INF/views/fragments/footer.jsp" %>
 </body>
 </html>
-

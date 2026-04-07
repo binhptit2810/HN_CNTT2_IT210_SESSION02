@@ -6,7 +6,6 @@
     <title>Dang nhap portal nhan su</title>
 </head>
 <body>
-<%@ include file="/WEB-INF/views/fragments/header.jsp" %>
 
 <h1>Dang nhap portal nhan su</h1>
 
@@ -28,6 +27,5 @@
 
 <p>Tai khoan demo: hr_manager/hr123, hr_staff/staff456</p>
 
-<%@ include file="/WEB-INF/views/fragments/footer.jsp" %>
 </body>
 </html>

@@ -1,4 +1,4 @@
-package org.example.session02.model;
+package org.example.session02.bai02.model;
 
 public class StudentReport {
     private final String studentId;

@@ -1,8 +1,8 @@
-package org.example.session02.controller;
+package org.example.session02.bai05.controller;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;
-import org.example.session02.service.AuthService;
+import org.example.session02.bai05.service.AuthService;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
